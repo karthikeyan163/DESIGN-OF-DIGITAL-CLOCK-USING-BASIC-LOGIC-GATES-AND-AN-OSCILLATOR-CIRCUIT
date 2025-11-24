@@ -10,6 +10,7 @@ To design and implement a digital clock circuit using an oscillator as the time-
 
 # THEORY 
 
+
 ![COMPONENT](https://github.com/user-attachments/assets/89705e02-8f46-4761-9a24-627521f72bc2)
 ![THEORY 2](https://github.com/user-attachments/assets/e385a3b5-42a1-425c-94dd-2b14e974fab5)
 
